@@ -1,0 +1,64 @@
+# Welcome to my PersonalWebsite wiki!
+
+This is a guide to setting up and explaining every component on the site.
+
+This project is a simple way of providing additional information that can not be added to my resume.
+
+## Todo
+
+There are several features that I want to implement in this website such as adding [sliding components](https://github.com/mciastek/sal) you find on a landing page and providing some sort of interactivity for the viewers.
+
+- [x] Set up Vue Project
+- [x] Create a simple Home Page
+- [ ] Add Sliding components on the homepage
+- [ ] Provide routing to other pages
+- [ ] Add in my personal information
+- [ ] Deploy somewhere
+- [ ] (BONUS) A back-end?
+
+## Basic Design
+
+The tentative design is the following:
+
+![sitemap image](https://i.imgur.com/OIoVzkb.png)
+
+As I work on this I might add more pages.
+
+### Home Page
+
+For the home page I want to give the following
+
+* Who Am I?
+* Educational background
+* A brief list of projects (Routes to actual projects page)
+* Experiences
+* Skills
+* Interests
+
+Using the sliding components will help section everything off.
+
+### Projects
+
+Here i go into detail about each project that I have worked on along with images to show off the development and final product. 
+
+### Resume
+
+Basically a [tl;dr](https://en.wikipedia.org/wiki/TL;DR) version of the homepage with just the important stuff employers wanna see.
+
+
+## Technology
+
+Here is  a list of technologies that was used in this project (as of right now):
+
+**Frameworks**
+
+* Vue.js
+* Bootstrap 4
+
+**Tools**
+
+* Visual Studio
+
+**Libraries**
+
+* Sal.js
