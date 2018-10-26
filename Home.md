@@ -6,7 +6,7 @@ This project is a simple way of providing additional information that can not be
 
 ## Todo
 
-There are several features that I want to implement in this website such as adding [sliding components](https://github.com/mciastek/sal) you find on a landing page and providing some sort of interactivity for the viewers.
+There are several features that I want to implement in this website such as adding [sliding components](https://github.com/mciastek/sal) you find on a landing page and providing some sort of interactivity for the viewers. Whats currently checked is from the master, other features may have been implemented on a different branch.
 
 - [x] Set up Vue Project
 - [x] Create a simple Home Page
