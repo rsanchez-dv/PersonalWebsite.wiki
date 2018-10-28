@@ -10,8 +10,10 @@ There are several features that I want to implement in this website such as addi
 - [x] Create a simple Home Page
 - [x] ~~Add Sliding components on the homepage~~
 - [x] Provide routing to other pages
-- [ ] Add in my personal information
 - [x] Deploy somewhere
+- [ ] Implement pdf.js for the resume part
+- [ ] Implement projects page
+- [ ] Add in my personal information (Probably Not Public)
 - [ ] (BONUS) A back-end?
 
 ## Basic Design
