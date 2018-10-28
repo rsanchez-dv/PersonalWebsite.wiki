@@ -1,5 +1,3 @@
-# Welcome to my PersonalWebsite wiki!
-
 This is a guide to setting up and explaining every component on the site.
 
 This project is a simple way of providing additional information that can not be added to my resume.This project is NOT COMPLETE YET. What is deployed is whats currently on master.
