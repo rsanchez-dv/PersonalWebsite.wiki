@@ -13,7 +13,7 @@ There are several features that I want to implement in this website such as addi
 - [x] ~~Add Sliding components on the homepage~~
 - [x] Provide routing to other pages
 - [ ] Add in my personal information
-- [ ] Deploy somewhere
+- [x] Deploy somewhere
 - [ ] (BONUS) A back-end?
 
 ## Basic Design
