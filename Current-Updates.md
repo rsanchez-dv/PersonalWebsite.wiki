@@ -16,5 +16,6 @@ Project has begun. Not high priority but I'll make some time.
   * A rough setup of the homepage is fully deployed online.
   * None of the other links work yet
   * NOT MOBILE FRIENDLY
+![](https://github.com/Zyxel-1/PersonalWebsite/blob/docs/documents/sample.gif)
 
 
