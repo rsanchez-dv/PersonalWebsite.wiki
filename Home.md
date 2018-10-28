@@ -10,8 +10,8 @@ There are several features that I want to implement in this website such as addi
 
 - [x] Set up Vue Project
 - [x] Create a simple Home Page
-- [ ] Add Sliding components on the homepage
-- [ ] Provide routing to other pages
+- [x] ~~Add Sliding components on the homepage~~
+- [x] Provide routing to other pages
 - [ ] Add in my personal information
 - [ ] Deploy somewhere
 - [ ] (BONUS) A back-end?
