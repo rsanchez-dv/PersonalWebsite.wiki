@@ -3,8 +3,10 @@ Haven't worked on this due to other work coming up. Basically the home page is c
 ### Whats New?
 * **Mobile Friendly**
   * All pages are mobile friendly so it renders properly on any phone.
+  * ![MobileHome Gif](https://github.com/Zyxel-1/PersonalWebsite/blob/docs/documents/Peek%202018-10-27%2019-17.gif)
 * **Vue-Router full implemented**
   * All links work on the site. 404 Error page now works as well.
+  * ![404ErrorPageGif](https://github.com/Zyxel-1/PersonalWebsite/blob/docs/documents/m1.gif)
 * **HomePage Refactored**
   * Fully utilize Bootstrap-Vue's functionalities
 # News and Updates(Sept 2018)
