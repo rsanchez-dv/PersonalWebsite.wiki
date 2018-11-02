@@ -1,4 +1,4 @@
-News and Updates (Nov 2018)
+# News and Updates (Nov 2018)
 
 Haven't worked on this due to other work coming up. Basically the home page is complete you just need to add routing to the buttons on Projects and add personal information.
 ### Whats New?
