@@ -11,8 +11,9 @@ There are several features that I want to implement in this website such as addi
 - [x] ~~Add Sliding components on the homepage~~
 - [x] Provide routing to other pages
 - [x] Deploy somewhere
-- [ ] Implement pdf.js for the resume part
-- [ ] Implement projects page
+- [x] ~~Implement pdf.js for the resume part~~ 
+- [x] Implement projects page
+- [ ] Refactor the content.vue to not look like a Wikipedia page.
 - [ ] Add in my personal information (Probably Not Public)
 - [ ] (BONUS) A back-end?
 
@@ -43,7 +44,7 @@ Here i go into detail about each project that I have worked on along with images
 
 ### Resume
 
-Basically a [tl;dr](https://en.wikipedia.org/wiki/TL;DR) version of the homepage with just the important stuff employers wanna see.
+Basically a [tl;dr](https://en.wikipedia.org/wiki/TL;DR) version of the homepage with just the important stuff employers wanna see. Basically it sends you to a google drive with the pdf there. Vue-PDF has given me some trouble since I wanted the pdf to be rendered on this site however I set it aside and continued with just linking it to google drive.
 
 
 ## Technology
@@ -56,9 +57,4 @@ Here is  a list of technologies that was used in this project (as of right now):
 * Bootstrap 4
 
 **Tools**
-
 * Visual Studio
-
-**Libraries**
-
-* Sal.js
