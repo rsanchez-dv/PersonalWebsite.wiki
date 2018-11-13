@@ -1,7 +1,16 @@
+# News and Updates (Nov 2018 part 2)
+Decided to go at it again with the homepage. Content.vue got refactored to implement sal.js for the content. While it looks really good right now it broke mobile viewing (stuff overlaps).
+### What's New?
+* **Redid the content page**
+  * Doesn't look like a Wikipedia page anymore
+  * ![New Homepage](https://github.com/Zyxel-1/PersonalWebsite/blob/master/src/assets/images/ProjectImages/PersonalWebsite/Nov12Version.gif)(New Homepage)
+  * Broke mobile viewing for the content page
+* **Fixed typos**
+  * Should of written everything in a document to verify grammar...
 # News and Updates (Nov 2018)
 
 Haven't worked on this due to other work coming up. Basically the home page is complete you just need to add routing to the buttons on Projects and add personal information.
-### Whats New?
+### What's New?
 
 * **Redid the landing page**
 
@@ -31,7 +40,7 @@ Haven't worked on this due to other work coming up. Basically the home page is c
 
 # News and Updates (Oct 2018)
 Haven't worked on this due to other work coming up. Basically the home page is complete you just need to add routing to the buttons on Projects and add personal information.
-### Whats New?
+### What's New?
 * **Mobile Friendly**
   * All pages are mobile friendly so it renders properly on any phone.
   * ![MobileHome Gif](https://github.com/Zyxel-1/PersonalWebsite/blob/docs/documents/Peek%202018-10-27%2019-17.gif)
@@ -42,7 +51,7 @@ Haven't worked on this due to other work coming up. Basically the home page is c
   * Fully utilize Bootstrap-Vue's functionalities
 # News and Updates(Sept 2018)
 Project has begun. Not high priority but I'll make some time.
-### Whats New?
+### What's New?
 * **Base Skeletal website up**
   * A rough setup of the homepage is fully deployed online.
   * None of the other links work yet
