@@ -13,8 +13,10 @@ There are several features that I want to implement in this website such as addi
 - [x] Deploy somewhere
 - [x] ~~Implement pdf.js for the resume part~~ 
 - [x] Implement projects page
-- [ ] Refactor the content.vue to not look like a Wikipedia page.
-- [ ] Add in my personal information (Probably Not Public)
+- [x] Refactor the content.vue to not look like a Wikipedia page.
+- [x] Add in my personal information (Probably Not Public)
+- [ ] Refactor CSS code, seriously I could do better
+- [ ] Fix (again) mobile compatibility
 - [ ] (BONUS) A back-end?
 
 ## Basic Design
