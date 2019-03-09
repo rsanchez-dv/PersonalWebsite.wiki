@@ -1,3 +1,8 @@
+# News and Updates (March 2019)
+Completely redid the homepage incorporating many other pages into this one. The only thing that is needed is fixing the nav bar links since they don't do anything yet.
+### What's New?
+* **Redone Homepage**
+
 # News and Updates (Nov 2018 part 2)
 Decided to go at it again with the homepage. Content.vue got refactored to implement sal.js for the content. While it looks really good right now it broke mobile viewing (stuff overlaps).
 ### What's New?
