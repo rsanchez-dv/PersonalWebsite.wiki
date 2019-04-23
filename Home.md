@@ -15,8 +15,8 @@ There are several features that I want to implement in this website such as addi
 - [x] Implement projects page
 - [x] Refactor the content.vue to not look like a Wikipedia page.
 - [x] Add in my personal information (Probably Not Public)
-- [ ] Refactor CSS code, seriously I could do better
-- [ ] Fix (again) mobile compatibility
+- [x] Refactor CSS code, seriously I could do better
+- [x] Fix (again) mobile compatibility
 - [ ] (BONUS) A back-end?
 
 ## Basic Design
